@@ -1,0 +1,14 @@
+.git
+.gitignore
+.env
+.vscode
+.claude
+.DS_Store
+node_modules
+dist
+src/generated
+*.tsbuildinfo
+docker-compose*.yml
+README.md
+DECISIONS.md
+Makefile
